@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14T22:55:12",
-  "totalPoints": 84,
+  "updated": "2026-12-14T23:05:12",
+  "totalPoints": 85,
   "oldestPoint": "2026-12-14T07:45:11",
-  "newestPoint": "2026-12-14T22:55:12",
+  "newestPoint": "2026-12-14T23:05:12",
   "center": {
     "lat": 36.763,
     "lng": 126.887,
@@ -5375,6 +5375,70 @@
         "wifi_ap3": 0,
         "density_level": "여유",
         "estimated_people": 13
+      },
+      "caravan": {
+        "total": 30,
+        "occupied": 19,
+        "checkin_today": 0,
+        "checkout_today": 0,
+        "occupancy_rate": 63,
+        "revenue_today": 2280000
+      }
+    },
+    {
+      "timestamp": "2026-12-14T23:05:12",
+      "time": "23:05",
+      "dayOfWeek": 1,
+      "isWeekend": false,
+      "dataSources": [
+        "기상청",
+        "기상청예보"
+      ],
+      "sensors": {
+        "pm25": 15.9,
+        "pm10": 20.6,
+        "temperature": 6.9,
+        "humidity": 59,
+        "noise": 40.3,
+        "windSpeed": 1.9,
+        "rainfall": 0,
+        "waterPH": 7,
+        "waterDO": 8.6,
+        "o3": null,
+        "no2": null,
+        "co": null,
+        "so2": null,
+        "airGrade": null,
+        "airDataTime": null,
+        "sky": 4,
+        "pty": 0,
+        "lgt": 0,
+        "weatherText": "흐림",
+        "skyText": "흐림",
+        "ptyText": ""
+      },
+      "power": {
+        "ess_capacity": 500,
+        "ess_current": 280,
+        "solar_output": 0,
+        "grid_import": 36,
+        "total_consumption": 36,
+        "re100_ratio": 0,
+        "smartlight_power": 1.8
+      },
+      "traffic": {
+        "volume": 10,
+        "speed": 47,
+        "congestion": "원활",
+        "drt_passengers": 7
+      },
+      "crowd": {
+        "wifi_total": 2,
+        "wifi_ap1": 1,
+        "wifi_ap2": 2,
+        "wifi_ap3": 0,
+        "density_level": "여유",
+        "estimated_people": 5
       },
       "caravan": {
         "total": 30,
