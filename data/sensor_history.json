@@ -1,78 +1,14 @@
 {
-  "updated": "2026-12-25T21:05:12",
+  "updated": "2026-12-25T21:15:11",
   "totalPoints": 396,
-  "oldestPoint": "2026-12-22T21:15:11",
-  "newestPoint": "2026-12-25T21:05:12",
+  "oldestPoint": "2026-12-22T21:25:11",
+  "newestPoint": "2026-12-25T21:15:11",
   "center": {
     "lat": 36.763,
     "lng": 126.887,
     "name": "도고 디지털 OASIS"
   },
   "data": [
-    {
-      "timestamp": "2026-12-22T21:15:11",
-      "time": "21:15",
-      "dayOfWeek": 2,
-      "isWeekend": false,
-      "dataSources": [
-        "기상청",
-        "기상청예보"
-      ],
-      "sensors": {
-        "pm25": 26.4,
-        "pm10": 37.9,
-        "temperature": -0.7,
-        "humidity": 89,
-        "noise": 42.5,
-        "windSpeed": 0.3,
-        "rainfall": 0,
-        "waterPH": 7.1,
-        "waterDO": 8.2,
-        "o3": null,
-        "no2": null,
-        "co": null,
-        "so2": null,
-        "airGrade": null,
-        "airDataTime": null,
-        "sky": 1,
-        "pty": 0,
-        "lgt": 0,
-        "weatherText": "맑음",
-        "skyText": "맑음",
-        "ptyText": ""
-      },
-      "power": {
-        "ess_capacity": 500,
-        "ess_current": 282,
-        "solar_output": 0,
-        "grid_import": 42,
-        "total_consumption": 42,
-        "re100_ratio": 0,
-        "smartlight_power": 1.8
-      },
-      "traffic": {
-        "volume": 22,
-        "speed": 44,
-        "congestion": "원활",
-        "drt_passengers": 9
-      },
-      "crowd": {
-        "wifi_total": 12,
-        "wifi_ap1": 5,
-        "wifi_ap2": 4,
-        "wifi_ap3": 3,
-        "density_level": "여유",
-        "estimated_people": 30
-      },
-      "caravan": {
-        "total": 30,
-        "occupied": 16,
-        "checkin_today": 0,
-        "checkout_today": 0,
-        "occupancy_rate": 53,
-        "revenue_today": 1920000
-      }
-    },
     {
       "timestamp": "2026-12-22T21:25:11",
       "time": "21:25",
@@ -25341,6 +25277,70 @@
         "wifi_ap1": 6,
         "wifi_ap2": 6,
         "wifi_ap3": 2,
+        "density_level": "여유",
+        "estimated_people": 35
+      },
+      "caravan": {
+        "total": 30,
+        "occupied": 24,
+        "checkin_today": 0,
+        "checkout_today": 0,
+        "occupancy_rate": 80,
+        "revenue_today": 2880000
+      }
+    },
+    {
+      "timestamp": "2026-12-25T21:15:11",
+      "time": "21:15",
+      "dayOfWeek": 5,
+      "isWeekend": false,
+      "dataSources": [
+        "기상청",
+        "기상청예보"
+      ],
+      "sensors": {
+        "pm25": 21.6,
+        "pm10": 17.4,
+        "temperature": -2.5,
+        "humidity": 51,
+        "noise": 45.1,
+        "windSpeed": 3,
+        "rainfall": 0,
+        "waterPH": 7.2,
+        "waterDO": 8.1,
+        "o3": null,
+        "no2": null,
+        "co": null,
+        "so2": null,
+        "airGrade": null,
+        "airDataTime": null,
+        "sky": 1,
+        "pty": 7,
+        "lgt": 0,
+        "weatherText": "눈날림",
+        "skyText": "맑음",
+        "ptyText": "눈날림"
+      },
+      "power": {
+        "ess_capacity": 500,
+        "ess_current": 276,
+        "solar_output": 0,
+        "grid_import": 42,
+        "total_consumption": 42,
+        "re100_ratio": 0,
+        "smartlight_power": 1.8
+      },
+      "traffic": {
+        "volume": 27,
+        "speed": 40,
+        "congestion": "원활",
+        "drt_passengers": 9
+      },
+      "crowd": {
+        "wifi_total": 14,
+        "wifi_ap1": 6,
+        "wifi_ap2": 7,
+        "wifi_ap3": 1,
         "density_level": "여유",
         "estimated_people": 35
       },
